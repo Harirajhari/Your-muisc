@@ -1,6 +1,6 @@
 <div align="center">
 
-# Your Music 🎵
+# Your Music my music🎵
 
 **Next-Gen Android Music Client with Spotify-Inspired Theming, Zero-Login Ad-Free Streaming, Real-Time Synced Lyrics & Lossless Audio.**
 
